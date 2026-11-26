@@ -1,0 +1,59 @@
+/* Estilos generales */
+body {
+    background-color: #fff4d6;
+    color: #3d1c13;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Cabecera y pie de página */
+header, footer {
+    background-color: #a52a20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.lema {
+    color: rgb(251, 255, 0);
+    font-style: italic;
+}
+
+footer a {
+    color: white;
+}
+
+/* Menú de navegación */
+nav {
+    background-color: #f4a340;
+    padding: 10px;
+}
+
+/* Contenido */
+h2 {
+    color: #a52a20;
+}
+
+.nombre-festival {
+    font-weight: bold;
+}
+
+/* Tablas de programación */
+caption {
+    font-weight: bold;
+}
+
+table, th, td {
+    border: 1px solid #3d1c13;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+}
+
+/* Botón del formulario */
+button {
+    background-color: #a52a20;
+    color: white;
+}

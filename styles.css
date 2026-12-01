@@ -1,13 +1,33 @@
-/* Estilos generales */
+/* ESTILOS GENERALES Y GRID */
+
 body {
+    display: grid;
+
+    /* Dos columnas: contenido principal y laterales */
+    grid-template-columns: 3fr 1fr;
+
+    /* Distribución de las areas de la página */
+    grid-template-areas:
+        "arriba arriba"
+        "menu menu"
+        "main informacion"
+        "main servicios"
+        "privacidad privacidad"
+        "footer footer";
+
+    gap: 20px;
+
     background-color: #fff4d6;
     color: #3d1c13;
     font-family: Arial, sans-serif;
     font-size: 16px;
 }
 
-/* Cabecera y pie de página */
-header, footer {
+
+/* CABECERA */
+
+header {
+    grid-area: arriba;
     background-color: #a52a20;
     color: white;
     text-align: center;
@@ -19,17 +39,26 @@ header, footer {
     font-style: italic;
 }
 
-footer a {
-    color: white;
-}
 
-/* Menú de navegación */
+/* MENU DE NAVEGACION */
+
 nav {
+    grid-area: menu;
     background-color: #f4a340;
     padding: 10px;
 }
 
-/* Contenido */
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    grid-area: main;
+    padding: 20px;
+
+    /* Permite que la columna se reduzca cuando haya poco espacio */
+    min-width: 0;
+}
+
 h2 {
     color: #a52a20;
 }
@@ -38,22 +67,93 @@ h2 {
     font-weight: bold;
 }
 
-/* Tablas de programación */
+/* Evita que las imágenes sean más anchas que su contenedor */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* LATERALES DE INFORMACIÓN */
+
+aside {
+    background-color: #f4a340;
+    padding: 20px;
+}
+
+#informacion {
+    grid-area: informacion;
+}
+
+#servicios {
+    grid-area: servicios;
+}
+
+
+/* TABLAS DE PROGRAMACIÓN DE ACTIVIDADES */
+
 caption {
     font-weight: bold;
 }
 
-table, th, td {
+table,
+th,
+td {
     border: 1px solid #3d1c13;
     border-collapse: collapse;
 }
 
-th, td {
+th,
+td {
     padding: 8px;
 }
 
-/* Botón del formulario */
+
+/* FORMULARIO */
+
 button {
     background-color: #a52a20;
     color: white;
+}
+
+
+/* PRIVACIDAD */
+
+#privacidad {
+    grid-area: privacidad;
+    background-color: #f4a340;
+    padding: 20px;
+}
+
+
+/* PIE DE PÁGINA */
+
+footer {
+    grid-area: footer;
+    background-color: #a52a20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: white;
+}
+
+
+/* ADAPTACIÓN A PANTALLAS PEQUEÑAS */
+
+@media (max-width: 600px) {
+    body {
+        grid-template-columns: 1fr;
+
+        grid-template-areas:
+            "arriba"
+            "menu"
+            "main"
+            "informacion"
+            "servicios"
+            "privacidad"
+            "footer";
+    }
 }

@@ -46,12 +46,30 @@ header {
 /* MENU DE NAVEGACION */
 
 nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
     grid-area: menu;
     background-color: #f4a340;
     padding: 10px;
     border: 1px solid #f4a340;
     border-radius: 8px;
     box-shadow: 2px 2px 5px #c9b99a;
+}
+
+/* Estilos para los enlaces */
+nav a {
+    color: #3d1c13;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* Efecto para los enlaces */
+nav a:hover {
+    background-color: #a52a20;
+    color: white;
 }
 
 

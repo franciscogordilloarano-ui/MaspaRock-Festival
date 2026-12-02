@@ -3,7 +3,7 @@
 body {
     display: grid;
 
-    /* Dos columnas: contenido principal y laterales */
+    /* Dos columnas: para separar el contenido principal y los laterales */
     grid-template-columns: 3fr 1fr;
 
     /* Distribución de las areas de la página */
@@ -32,6 +32,9 @@ header {
     color: white;
     text-align: center;
     padding: 15px;
+    border: 1px solid #a52a20;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px #c9b99a;
 }
 
 .lema {
@@ -46,6 +49,9 @@ nav {
     grid-area: menu;
     background-color: #f4a340;
     padding: 10px;
+    border: 1px solid #f4a340;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px #c9b99a;
 }
 
 
@@ -53,10 +59,14 @@ nav {
 
 main {
     grid-area: main;
+    background-color: #fffaf0;
+    margin-bottom: 20px;
     padding: 20px;
-
-    /* Permite que la columna se reduzca cuando haya poco espacio */
+    border: 1px solid #fffaf0;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px #c9b99a;
     min-width: 0;
+    /* hace que la columna se reduzca cuando haya poco espacio */
 }
 
 h2 {
@@ -67,7 +77,7 @@ h2 {
     font-weight: bold;
 }
 
-/* Evita que las imágenes sean más anchas que su contenedor */
+/* Evita que las imágenes sean más anchas que su contenedor y se ajusten en altura */
 img {
     max-width: 100%;
     height: auto;
@@ -79,6 +89,9 @@ img {
 aside {
     background-color: #f4a340;
     padding: 20px;
+    border: 1px solid #f4a340;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px #c9b99a;
 }
 
 #informacion {
@@ -123,6 +136,9 @@ button {
     grid-area: privacidad;
     background-color: #f4a340;
     padding: 20px;
+    border: 1px solid #df862b;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px #c9b99a;
 }
 
 
@@ -134,6 +150,8 @@ footer {
     color: white;
     text-align: center;
     padding: 15px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px #c9b99a;
 }
 
 footer a {
@@ -141,7 +159,7 @@ footer a {
 }
 
 
-/* ADAPTACIÓN A PANTALLAS PEQUEÑAS */
+/* ADAPTACIÓN PARA PANTALLAS PEQUEÑAS */
 
 @media (max-width: 600px) {
     body {

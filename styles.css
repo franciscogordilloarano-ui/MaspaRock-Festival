@@ -23,7 +23,6 @@ body {
     font-size: 16px;
 }
 
-
 /* CABECERA */
 
 header {
@@ -41,7 +40,6 @@ header {
     color: rgb(251, 255, 0);
     font-style: italic;
 }
-
 
 /* MENU DE NAVEGACION */
 
@@ -64,6 +62,7 @@ nav a {
     text-decoration: none;
     padding: 8px;
     border-radius: 5px;
+    font-weight: bold;
 }
 
 /* Efecto para los enlaces */
@@ -71,7 +70,6 @@ nav a:hover {
     background-color: #a52a20;
     color: white;
 }
-
 
 /* CONTENIDO PRINCIPAL */
 
@@ -87,6 +85,28 @@ main {
     /* hace que la columna se reduzca cuando haya poco espacio */
 }
 
+/* GALERÍA DE ACTIVIDADES */
+
+.galeria-actividades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.galeria-actividades article {
+    flex: 1;
+    background-color: #fff4d6;
+    border: 1px solid #b28d54;
+    border-radius: 8px;
+    padding: 10px;
+    transition: transform 0.3s;
+}
+
+/* Efecto que amplia la tarjeta al pasar el ratón */
+.galeria-actividades article:hover {
+    transform: scale(1.05);
+}
+
 h2 {
     color: #a52a20;
 }
@@ -95,12 +115,11 @@ h2 {
     font-weight: bold;
 }
 
-/* Evita que las imágenes sean más anchas que su contenedor y se ajusten en altura */
+/* Evita que las imágenes se desborden y se ajusten en altura */
 img {
     max-width: 100%;
     height: auto;
 }
-
 
 /* LATERALES DE INFORMACIÓN */
 
@@ -120,8 +139,7 @@ aside {
     grid-area: servicios;
 }
 
-
-/* TABLAS DE PROGRAMACIÓN DE ACTIVIDADES */
+/* TABLAS DE HORARIOS DE ACTIVIDADES */
 
 caption {
     font-weight: bold;
@@ -139,14 +157,62 @@ td {
     padding: 8px;
 }
 
-
-/* FORMULARIO */
-
-button {
+/* Color de los encabezados */
+th {
     background-color: #a52a20;
     color: white;
 }
 
+/* Color de las filas pares */
+tbody tr:nth-child(even) {
+    background-color: #ffe3b0;
+}
+
+/* Color de la fila al pasar el ratón */
+tbody tr:hover {
+    background-color: #f4a340;
+}
+
+/* FORMULARIO */
+
+form {
+    background-color: #fff4d6;
+    border: 1px solid #b28d54;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Estilos para los campos */
+fieldset {
+    border: 1px solid #f4a340;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+/* Estilos para las etiquetas */
+form label {
+    color: #3d1c13;
+}
+
+/* Estilos para texto, lista y comentarios */
+form input,
+form select,
+form textarea {
+    padding: 8px;
+    border: 1px solid #f4a340;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* Estilos para el boton */
+button {
+    background-color: #a52a20;
+    color: white;
+    padding: 15px;
+    border: 1px solid #7d2018;
+    border-radius: 8px;
+}
 
 /* PRIVACIDAD */
 
@@ -158,7 +224,6 @@ button {
     border-radius: 8px;
     box-shadow: 2px 2px 5px #c9b99a;
 }
-
 
 /* PIE DE PÁGINA */
 
@@ -175,7 +240,6 @@ footer {
 footer a {
     color: white;
 }
-
 
 /* ADAPTACIÓN PARA PANTALLAS PEQUEÑAS */
 
